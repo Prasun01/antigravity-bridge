@@ -16,9 +16,10 @@ jobs:
       - name: Install Flet
         run: pip install flet
       - name: Build APK
-        run: flet build apk
+        run: flet build apk --yes
       - name: Upload APK
         uses: actions/upload-artifact@v3
         with:
           name: app-apk
           path: build/apk/app-release.apk
+
